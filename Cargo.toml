@@ -1,0 +1,15 @@
+[package]
+name = "matrix-discord-bridge"
+version = "0.0.0"
+edition = "2024"
+
+[dependencies]
+anyhow = { version = "1.0.100", features = ["backtrace"] }
+axum = "0.8.7"
+dotenvy = "0.15.7"
+ruma = { version = "0.14.0", features = ["appservice-api"] }
+ruma-client-api = { version = "0.22.0", features = ["client", "server"] }
+serde_json = "1.0.145"
+serenity = "0.12"
+sqlx = { version = "0.8.6", features = ["runtime-tokio", "sqlite"] }
+tokio = { version = "1.21.2", features = ["full"] }
